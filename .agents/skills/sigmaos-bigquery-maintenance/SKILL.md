@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bigquery-maintenance
-description: Maintain SigmaOS-bigquery (system): BigQuery serverless data warehouse client for SigmaOS
+description: "Maintain SigmaOS-bigquery (system): BigQuery serverless data warehouse client for SigmaOS"
 ---
 
 # SigmaOS-bigquery Maintenance & Parity Skill
